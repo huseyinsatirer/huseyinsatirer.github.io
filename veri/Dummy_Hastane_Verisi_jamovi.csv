@@ -1,0 +1,101 @@
+Hasta_ID,Basvuru_Tarihi,Basvuru_Sekli,Triyaj,Basvuru_Birimi,Yas,Cinsiyet,Ikamet_Ili,Sigorta_Turu,Tani_Kodu,Tani_Adi,Sistolik_TA,Kilo_kg,Sigara,Kan_Grubu,Hemoglobin_g_dL,AKS_mg_dL,Bekleme_Suresi_dk,Agri_Skoru,Yatis_Suresi_Gun,Taburcu_Durumu,Memnuniyet
+1001,2026-09-30,Poliklinik,,Göğüs Hastalıkları,61,E,Denizli,Özel Sigorta,J44.9,KOAH,134,86,Evet,A Rh+,14.3,97,9,4,12,Şifa ile taburcu,5
+1002,2026-10-04,Poliklinik,,Dahiliye,43,E,Isparta,SGK,N39.0,İdrar yolu enfeksiyonu,126,63,Hayır,A Rh+,13.9,78,50,1,0,Ayaktan tedavi,5
+1003,2026-09-03,Poliklinik,,Dahiliye,72,E,Isparta,SGK,E11.9,Tip 2 diyabet,126,75,Hayır,0 Rh+,16.1,244,21,2,0,Ayaktan tedavi,4
+1004,2026-11-19,Acil,Sarı,Acil Servis,69,E,Burdur,SGK,J44.9,KOAH,109,60,Hayır,B Rh+,12.1,118,35,0,7,Şifa ile taburcu,2
+1005,2026-11-27,Acil,Kırmızı,Acil Servis,62,K,Isparta,SGK,I50.9,Kalp yetmezliği,98,76,Hayır,0 Rh+,15.2,122,3,4,0,Ayaktan tedavi,5
+1006,2026-11-10,Poliklinik,,Kardiyoloji,77,K,Isparta,SGK,I50.9,Kalp yetmezliği,94,64,Evet,B Rh+,15.1,100,41,2,3,Şifa ile taburcu,5
+1007,2026-11-14,Acil,Sarı,Acil Servis,43,K,Denizli,SGK,G43.9,Migren,126,61,Hayır,A Rh+,12.2,77,35,7,0,Ayaktan tedavi,1
+1008,2026-09-14,Poliklinik,,Kardiyoloji,68,E,Isparta,Özel Sigorta,I50.9,Kalp yetmezliği,128,56,Hayır,AB Rh+,13.5,90,12,5,6,Şifa ile taburcu,4
+1009,2026-10-02,Acil,Sarı,Acil Servis,55,E,Denizli,SGK,J18.9,Pnömoni,120,88,Hayır,B Rh+,15.0,100,17,6,0,Ayaktan tedavi,4
+1010,2026-10-29,Poliklinik,,Göğüs Hastalıkları,18,E,Afyonkarahisar,Özel Sigorta,J18.9,Pnömoni,130,94,Evet,0 Rh-,11.5,85,25,4,0,Ayaktan tedavi,5
+1011,2026-09-07,Poliklinik,,Dahiliye,60,K,Antalya,SGK,E11.9,Tip 2 diyabet,107,69,Hayır,0 Rh+,11.8,206,48,2,0,Ayaktan tedavi,
+1012,2026-09-03,Poliklinik,,Nöroloji,27,E,Isparta,SGK,G43.9,Migren,152,85,Hayır,A Rh+,16.2,89,44,5,0,Ayaktan tedavi,5
+1013,2026-10-29,Poliklinik,,Göğüs Hastalıkları,60,K,Ankara,SGK,J44.9,KOAH,139,73,Evet,0 Rh+,11.7,91,40,2,0,Ayaktan tedavi,4
+1014,2026-10-28,Poliklinik,,Göğüs Hastalıkları,35,K,Antalya,SGK,J45.9,Astım,142,62,Hayır,A Rh+,14.3,104,34,1,0,Ayaktan tedavi,5
+1015,2026-11-05,Acil,Sarı,Acil Servis,44,E,Burdur,Özel Sigorta,S52.5,Önkol kırığı,113,96,Hayır,0 Rh+,10.8,116,25,7,3,Şifa ile taburcu,4
+1016,2026-09-29,Poliklinik,,Kardiyoloji,53,K,Antalya,Yok,I50.9,Kalp yetmezliği,114,56,Hayır,0 Rh+,15.1,104,26,2,7,Şifa ile taburcu,5
+1017,2026-09-21,Poliklinik,,Ortopedi,28,K,Isparta,SGK,M54.5,Bel ağrısı,130,50,Hayır,A Rh-,10.8,87,30,8,0,Ayaktan tedavi,4
+1018,2026-09-29,Acil,Yeşil,Acil Servis,43,K,Konya,SGK,N39.0,İdrar yolu enfeksiyonu,115,74,Evet,A Rh+,13.1,87,19,3,0,Ayaktan tedavi,5
+1019,2026-11-18,Poliklinik,,Dahiliye,50,E,Denizli,SGK,N39.0,İdrar yolu enfeksiyonu,123,63,Evet,0 Rh+,13.3,88,38,7,2,Şifa ile taburcu,5
+1020,2026-09-12,Poliklinik,,Kardiyoloji,57,K,Antalya,SGK,I10,Hipertansiyon,151,76,Hayır,0 Rh+,15.1,80,44,3,0,Ayaktan tedavi,3
+1021,2026-09-02,Poliklinik,,Kardiyoloji,83,K,Isparta,SGK,I10,Hipertansiyon,179,93,Evet,0 Rh+,,110,20,3,0,Ayaktan tedavi,3
+1022,2026-11-18,Poliklinik,,Nöroloji,22,E,Isparta,SGK,G43.9,Migren,134,92,Hayır,0 Rh+,15.8,94,58,8,0,Ayaktan tedavi,4
+1023,2026-09-10,Acil,Sarı,Acil Servis,25,K,Isparta,SGK,M54.5,Bel ağrısı,125,64,Evet,0 Rh+,12.8,97,12,4,0,Ayaktan tedavi,4
+1024,2026-09-08,Poliklinik,,Ortopedi,52,K,Burdur,SGK,S52.5,Önkol kırığı,119,78,Hayır,B Rh+,,114,23,7,6,Şifa ile taburcu,5
+1025,2026-09-06,Poliklinik,,Göğüs Hastalıkları,26,K,Denizli,SGK,J45.9,Astım,130,61,Evet,0 Rh+,10.1,102,42,4,0,Ayaktan tedavi,5
+1026,2026-10-17,Acil,Sarı,Acil Servis,75,K,Isparta,Özel Sigorta,I25.1,Koroner arter hastalığı,92,103,Evet,0 Rh+,13.0,107,185,5,0,Ayaktan tedavi,
+1027,2026-10-13,Poliklinik,,Dahiliye,41,K,Konya,Yok,E11.9,Tip 2 diyabet,139,76,Hayır,B Rh+,,133,15,1,0,Ayaktan tedavi,5
+1028,2026-10-15,Poliklinik,,Kardiyoloji,64,E,Isparta,SGK,I10,Hipertansiyon,149,96,Hayır,A Rh+,12.9,114,46,2,0,Ayaktan tedavi,1
+1029,2026-09-26,Poliklinik,,Ortopedi,18,K,Isparta,SGK,M54.5,Bel ağrısı,112,76,Hayır,0 Rh+,11.3,111,100,8,15,Şifa ile taburcu,4
+1030,2026-11-22,Poliklinik,,Kardiyoloji,77,K,Ankara,SGK,I10,Hipertansiyon,157,45,Hayır,A Rh+,14.0,99,31,1,0,Ayaktan tedavi,4
+1031,2026-11-20,Poliklinik,,Kardiyoloji,53,E,Ankara,SGK,I10,Hipertansiyon,128,83,Hayır,,,105,25,2,3,Şifa ile taburcu,4
+1032,2026-10-24,Poliklinik,,Kardiyoloji,33,E,Denizli,Özel Sigorta,I10,Hipertansiyon,161,83,Evet,,13.5,102,48,2,0,Ayaktan tedavi,3
+1033,2026-11-17,Poliklinik,,Kardiyoloji,57,K,Konya,SGK,I10,Hipertansiyon,143,68,Hayır,0 Rh+,13.5,82,20,2,0,Ayaktan tedavi,5
+1034,2026-10-06,Poliklinik,,Kardiyoloji,56,K,Konya,SGK,I50.9,Kalp yetmezliği,117,69,Hayır,B Rh+,12.9,99,23,3,11,Şifa ile taburcu,3
+1035,2026-11-27,Poliklinik,,Göğüs Hastalıkları,88,E,Burdur,SGK,J44.9,KOAH,127,85,Hayır,B Rh+,17.5,113,53,0,10,Şifa ile taburcu,5
+1036,2026-11-21,Poliklinik,,Kardiyoloji,53,E,Afyonkarahisar,SGK,I10,Hipertansiyon,162,78,Evet,0 Rh+,11.3,118,7,3,0,Ayaktan tedavi,4
+1037,2026-09-24,Poliklinik,,Genel Cerrahi,28,E,Konya,Yok,K80.2,Safra kesesi taşı,142,66,Evet,A Rh+,15.5,105,30,7,0,Ayaktan tedavi,5
+1038,2026-11-01,Poliklinik,,Nöroloji,22,K,Isparta,SGK,G43.9,Migren,126,69,Hayır,AB Rh+,11.3,79,37,8,0,Ayaktan tedavi,4
+1039,2026-09-10,Poliklinik,,Genel Cerrahi,67,K,Isparta,SGK,K80.2,Safra kesesi taşı,120,83,Evet,B Rh+,11.9,86,20,4,2,Şifa ile taburcu,4
+1040,2026-09-28,Acil,Yeşil,Acil Servis,20,K,Isparta,SGK,K80.2,Safra kesesi taşı,106,52,Hayır,A Rh+,12.6,96,33,6,5,Şifa ile taburcu,5
+1041,2026-11-17,Poliklinik,,Genel Cerrahi,65,K,Konya,SGK,K80.2,Safra kesesi taşı,155,68,Hayır,0 Rh+,13.0,85,25,5,6,Sevk edildi,4
+1042,2026-09-30,Poliklinik,,Ortopedi,39,E,Denizli,SGK,M54.5,Bel ağrısı,115,90,Hayır,B Rh+,14.4,96,28,8,0,Ayaktan tedavi,3
+1043,2026-11-25,Poliklinik,,Ortopedi,31,K,Burdur,Özel Sigorta,S52.5,Önkol kırığı,138,80,Hayır,0 Rh+,9.8,94,29,10,21,Şifa ile taburcu,3
+1044,2026-10-15,Acil,Yeşil,Acil Servis,67,K,Burdur,SGK,N39.0,İdrar yolu enfeksiyonu,116,64,Hayır,A Rh+,13.5,84,18,3,0,Ayaktan tedavi,4
+1045,2026-10-05,Acil,Yeşil,Acil Servis,88,K,Konya,SGK,N39.0,İdrar yolu enfeksiyonu,112,51,Evet,0 Rh+,12.8,94,16,3,0,Ayaktan tedavi,4
+1046,2026-09-19,Poliklinik,,Ortopedi,70,E,Burdur,Özel Sigorta,M54.5,Bel ağrısı,150,85,Evet,A Rh+,14.2,110,41,5,0,Ayaktan tedavi,4
+1047,2026-10-06,Poliklinik,,Ortopedi,43,K,Isparta,SGK,M54.5,Bel ağrısı,135,54,Hayır,0 Rh+,,97,32,7,0,Ayaktan tedavi,
+1048,2026-11-16,Poliklinik,,Kardiyoloji,63,E,Isparta,SGK,I10,Hipertansiyon,155,82,Evet,0 Rh+,16.1,86,83,1,4,Şifa ile taburcu,5
+1049,2026-09-15,Poliklinik,,Dahiliye,45,K,Konya,SGK,E11.9,Tip 2 diyabet,132,74,Hayır,A Rh+,14.3,217,36,0,3,Şifa ile taburcu,
+1050,2026-10-02,Poliklinik,,Göğüs Hastalıkları,71,K,Antalya,SGK,J44.9,KOAH,128,58,Evet,A Rh+,12.1,86,27,4,7,Kendi isteğiyle çıkış,5
+1051,2026-11-01,Acil,Kırmızı,Acil Servis,38,E,Isparta,Özel Sigorta,J18.9,Pnömoni,118,77,Hayır,A Rh+,14.3,97,5,3,5,Şifa ile taburcu,4
+1052,2026-09-08,Poliklinik,,Kardiyoloji,56,E,Konya,SGK,I10,Hipertansiyon,162,91,Evet,A Rh+,12.6,92,53,0,2,Şifa ile taburcu,3
+1053,2026-09-26,Poliklinik,,Kardiyoloji,67,K,İstanbul,SGK,I50.9,Kalp yetmezliği,110,69,Hayır,0 Rh+,10.9,87,12,4,9,Şifa ile taburcu,4
+1054,2026-09-17,Poliklinik,,Göğüs Hastalıkları,29,K,Afyonkarahisar,SGK,J18.9,Pnömoni,115,61,Hayır,AB Rh-,12.8,112,26,4,4,Şifa ile taburcu,5
+1055,2026-09-05,Poliklinik,,Dahiliye,52,E,Konya,SGK,E11.9,Tip 2 diyabet,140,88,Evet,A Rh+,,142,28,0,3,Sevk edildi,5
+1056,2026-10-30,Poliklinik,,Kardiyoloji,80,K,Isparta,SGK,I50.9,Kalp yetmezliği,105,64,Hayır,A Rh+,13.5,78,18,5,12,Şifa ile taburcu,5
+1057,2026-11-10,Poliklinik,,Göğüs Hastalıkları,60,E,Isparta,SGK,J44.9,KOAH,135,72,Evet,AB Rh+,14.6,85,37,3,6,Şifa ile taburcu,4
+1058,2026-10-28,Acil,Kırmızı,Acil Servis,70,E,Antalya,Yok,I25.1,Koroner arter hastalığı,123,90,Hayır,0 Rh+,16.4,102,3,5,0,Ayaktan tedavi,4
+1059,2026-11-04,Poliklinik,,Göğüs Hastalıkları,64,E,Isparta,SGK,J44.9,KOAH,109,59,Evet,0 Rh+,14.9,92,24,5,0,Ayaktan tedavi,2
+1060,2026-10-26,Poliklinik,,Kardiyoloji,66,E,Isparta,SGK,I10,Hipertansiyon,164,65,Hayır,B Rh+,13.9,104,6,3,0,Ayaktan tedavi,4
+1061,2026-10-20,Acil,Yeşil,Acil Servis,61,E,Antalya,SGK,G43.9,Migren,123,77,Evet,B Rh+,15.0,86,28,10,0,Ayaktan tedavi,4
+1062,2026-10-12,Poliklinik,,Dahiliye,44,E,Isparta,SGK,E11.9,Tip 2 diyabet,136,57,Hayır,A Rh-,11.8,129,24,0,0,Ayaktan tedavi,5
+1063,2026-09-23,Poliklinik,,Dahiliye,36,K,Burdur,Yok,E11.9,Tip 2 diyabet,128,58,Hayır,AB Rh+,13.0,179,19,0,0,Ayaktan tedavi,5
+1064,2026-11-28,Acil,Sarı,Acil Servis,76,K,Denizli,SGK,M54.5,Bel ağrısı,146,72,Evet,A Rh+,13.5,106,11,6,0,Ayaktan tedavi,4
+1065,2026-11-12,Poliklinik,,Göğüs Hastalıkları,68,K,Isparta,SGK,J45.9,Astım,108,68,Evet,A Rh+,12.9,112,46,0,0,Ayaktan tedavi,4
+1066,2026-09-07,Poliklinik,,Dahiliye,59,E,Isparta,Özel Sigorta,N39.0,İdrar yolu enfeksiyonu,115,73,Hayır,0 Rh+,13.8,86,35,3,0,Ayaktan tedavi,4
+1067,2026-11-14,Poliklinik,,Göğüs Hastalıkları,55,K,Isparta,SGK,J44.9,KOAH,135,51,Evet,0 Rh+,14.1,101,21,5,3,Şifa ile taburcu,1
+1068,2026-10-02,Poliklinik,,Göğüs Hastalıkları,75,K,Antalya,Özel Sigorta,J45.9,Astım,119,71,Hayır,AB Rh+,13.2,96,14,5,0,Ayaktan tedavi,5
+1069,2026-11-24,Poliklinik,,Kardiyoloji,51,E,Isparta,SGK,I50.9,Kalp yetmezliği,113,72,Hayır,A Rh+,14.0,99,27,4,4,Şifa ile taburcu,4
+1070,2026-09-12,Poliklinik,,Kardiyoloji,90,E,Antalya,SGK,I50.9,Kalp yetmezliği,138,76,Hayır,0 Rh+,12.9,86,75,3,4,Şifa ile taburcu,
+1071,2026-09-02,Poliklinik,,Kardiyoloji,84,K,Isparta,SGK,I50.9,Kalp yetmezliği,153,65,Evet,A Rh+,11.7,100,58,1,30,Şifa ile taburcu,4
+1072,2026-09-30,Poliklinik,,Kardiyoloji,65,K,Konya,SGK,I10,Hipertansiyon,158,65,Hayır,0 Rh+,11.8,78,37,3,0,Ayaktan tedavi,4
+1073,2026-10-03,Poliklinik,,Ortopedi,40,K,Ankara,SGK,M54.5,Bel ağrısı,132,52,Hayır,A Rh+,14.4,108,185,5,0,Ayaktan tedavi,1
+1074,2026-11-08,Acil,Yeşil,Acil Servis,71,K,Burdur,SGK,S52.5,Önkol kırığı,108,76,Hayır,,12.7,98,12,10,12,Şifa ile taburcu,4
+1075,2026-10-07,Poliklinik,,Göğüs Hastalıkları,91,E,Isparta,SGK,J44.9,KOAH,137,83,Evet,A Rh+,17.6,97,69,6,0,Ayaktan tedavi,4
+1076,2026-11-20,Poliklinik,,Ortopedi,53,E,Isparta,SGK,S52.5,Önkol kırığı,107,90,Hayır,A Rh+,15.0,108,12,7,0,Ayaktan tedavi,
+1077,2026-11-20,Poliklinik,,Genel Cerrahi,38,E,Antalya,SGK,K80.2,Safra kesesi taşı,134,98,Hayır,A Rh+,14.2,109,23,4,0,Ayaktan tedavi,3
+1078,2026-09-08,Poliklinik,,Ortopedi,22,E,Konya,SGK,M54.5,Bel ağrısı,122,96,Hayır,A Rh+,17.2,70,19,5,0,Ayaktan tedavi,4
+1079,2026-10-30,Poliklinik,,Nöroloji,21,K,Denizli,SGK,G43.9,Migren,144,60,Evet,0 Rh+,12.3,104,185,5,0,Ayaktan tedavi,4
+1080,2026-11-23,Acil,Kırmızı,Acil Servis,49,E,Afyonkarahisar,SGK,E11.9,Tip 2 diyabet,133,91,Hayır,0 Rh+,13.6,131,2,1,0,Ayaktan tedavi,4
+1081,2026-09-28,Poliklinik,,Kardiyoloji,68,E,Isparta,SGK,I10,Hipertansiyon,175,88,Hayır,0 Rh+,14.8,104,13,2,0,Ayaktan tedavi,1
+1082,2026-11-26,Acil,Yeşil,Acil Servis,46,K,Burdur,SGK,I10,Hipertansiyon,129,57,Hayır,A Rh+,11.9,87,12,2,0,Ayaktan tedavi,4
+1083,2026-09-28,Poliklinik,,Ortopedi,79,E,Antalya,SGK,M54.5,Bel ağrısı,160,85,Evet,A Rh+,16.7,69,18,9,0,Ayaktan tedavi,3
+1084,2026-10-25,Acil,Kırmızı,Acil Servis,69,K,Afyonkarahisar,SGK,K80.2,Safra kesesi taşı,134,55,Evet,B Rh+,10.7,125,6,9,0,Ayaktan tedavi,5
+1085,2026-09-17,Acil,Yeşil,Acil Servis,65,K,Antalya,SGK,J18.9,Pnömoni,109,71,Hayır,A Rh+,13.0,106,14,4,3,Şifa ile taburcu,4
+1086,2026-11-25,Poliklinik,,Dahiliye,59,E,Burdur,SGK,E11.9,Tip 2 diyabet,138,61,Hayır,0 Rh+,12.2,113,18,0,0,Ayaktan tedavi,5
+1087,2026-09-22,Poliklinik,,Kardiyoloji,72,E,Isparta,SGK,I10,Hipertansiyon,116,107,Evet,A Rh+,14.2,99,58,2,0,Ayaktan tedavi,5
+1088,2026-09-30,Acil,Yeşil,Acil Servis,55,E,Konya,Yok,I10,Hipertansiyon,136,66,Hayır,0 Rh+,15.5,110,42,1,2,Sevk edildi,
+1089,2026-10-18,Poliklinik,,Kardiyoloji,59,E,Burdur,SGK,I10,Hipertansiyon,158,70,Hayır,B Rh+,14.9,105,44,3,2,Şifa ile taburcu,
+1090,2026-10-22,Poliklinik,,Göğüs Hastalıkları,78,K,Isparta,SGK,J18.9,Pnömoni,129,71,Hayır,A Rh+,12.4,79,41,5,0,Ayaktan tedavi,3
+1091,2026-09-03,Acil,Sarı,Acil Servis,41,K,Isparta,SGK,J45.9,Astım,128,64,Hayır,0 Rh+,15.2,109,29,4,4,Şifa ile taburcu,4
+1092,2026-11-20,Poliklinik,,Kardiyoloji,52,E,Isparta,SGK,I10,Hipertansiyon,158,74,Evet,A Rh+,14.9,83,60,0,3,Şifa ile taburcu,3
+1093,2026-09-15,Poliklinik,,Nöroloji,18,E,İstanbul,SGK,G43.9,Migren,125,82,Hayır,A Rh+,13.4,63,19,5,0,Ayaktan tedavi,
+1094,2026-11-30,Poliklinik,,Kardiyoloji,87,E,Burdur,SGK,I25.1,Koroner arter hastalığı,114,63,Hayır,0 Rh-,12.1,70,12,8,6,Şifa ile taburcu,3
+1095,2026-09-11,Acil,Kırmızı,Acil Servis,18,K,Isparta,SGK,E11.9,Tip 2 diyabet,124,63,Hayır,0 Rh-,12.9,245,5,1,0,Ayaktan tedavi,5
+1096,2026-11-12,Acil,Sarı,Acil Servis,77,E,İstanbul,SGK,J44.9,KOAH,126,70,Hayır,0 Rh-,15.8,101,15,4,0,Ayaktan tedavi,1
+1097,2026-09-14,Poliklinik,,Göğüs Hastalıkları,58,K,Burdur,SGK,J44.9,KOAH,132,64,Hayır,A Rh+,13.1,109,119,4,0,Ayaktan tedavi,4
+1098,2026-10-04,Poliklinik,,Dahiliye,60,E,Isparta,SGK,E11.9,Tip 2 diyabet,146,70,Hayır,B Rh+,13.0,248,43,2,7,Şifa ile taburcu,
+1099,2026-09-06,Poliklinik,,Göğüs Hastalıkları,18,K,Ankara,SGK,J18.9,Pnömoni,118,61,Evet,A Rh+,12.5,106,32,4,2,Şifa ile taburcu,5
+1100,2026-10-23,Acil,Yeşil,Acil Servis,39,K,Isparta,SGK,S52.5,Önkol kırığı,128,58,Hayır,A Rh-,15.5,111,210,7,2,Şifa ile taburcu,
