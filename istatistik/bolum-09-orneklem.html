@@ -283,6 +283,13 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
       <div id="gecmis-kutu" class="gizli" style="display:flex;flex-direction:column;gap:6px">
         <div class="not">Karıştırdıktan sonra tadılan kaşıklar (tuz tanesi):</div>
         <div class="gecmis" id="gecmis"></div>
+        <div class="kasik-ist" id="kasik-ist" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:6px">
+          <div class="ozet-kutu" style="background:var(--sand);padding:10px 12px"><span class="ne" style="font-size:15px">Ortalama</span><span class="sayi" style="font-size:24px" id="ki-ort">—</span></div>
+          <div class="ozet-kutu" style="background:var(--sand);padding:10px 12px"><span class="ne" style="font-size:15px">Ortanca</span><span class="sayi" style="font-size:24px" id="ki-med">—</span></div>
+          <div class="ozet-kutu" style="background:var(--lav);padding:10px 12px"><span class="ne" style="font-size:15px">Standart sapma</span><span class="sayi" style="font-size:24px" id="ki-ss">—</span></div>
+          <div class="ozet-kutu" style="background:var(--lav);padding:10px 12px"><span class="ne" style="font-size:15px">Varyans</span><span class="sayi" style="font-size:24px" id="ki-var">—</span></div>
+        </div>
+        <p class="not" id="ki-not">Ortalama ve ortancayı Bölüm 5'te, standart sapma ve varyansı Bölüm 6'da gördük (SS n − 1 ile hesaplanır). Burada SS, <b>kaşıktan kaşığa oynamanın</b> ölçüsüdür. SS için en az 2 kaşık gerekir.</p>
       </div>
     </div>
   </div>
@@ -320,6 +327,12 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
       <p>Kazandaki deneyde her kaşık biraz farklı çıktı (9, 14, 12 gibi). Kazan iyi karıştırılmış olsa bile bu farklar olur. Bu kaçınılmaz oynamaya <b>örnekleme hatası</b> denir. "Hata" burada yanlışlık anlamına gelmez; şansın payı anlamına gelir.</p>
     </div>
   </details>
+
+  <div class="card" style="background:var(--lav);gap:10px">
+    <b style="font-size:21px">Herkese sorsaydık ne olurdu?</b>
+    <p style="font-size:18px;line-height:1.55;margin:0">Herkesin hangi partiye oy verdiğini ölçmeye kalksaydık bu bir anket olmazdı, <b>seçimin kendisi</b> olurdu. Seçim, bütün seçmenlerin tek tek "ölçüldüğü" dev bir sayımdır: aylarca hazırlık, on binlerce sandık ve görevli ister. Evrenin tamamını ölçmeye <b>tam sayım</b> denir; seçim ve nüfus sayımı böyledir.</p>
+    <p style="font-size:18px;line-height:1.55;margin:0">Anket, seçimin birkaç bin kişilik provasıdır: tam sayımın yapamadığını, yani sonucu <b>önceden ve ucuza</b> tahmin etmeyi dener. Hastanede de aynısı: bütün hasta dosyalarını incelemek tam sayım, kura ile seçilen 100 dosyaya bakmak örneklemdir.</p>
+  </div>
 </section>
 
 <!-- ═══════════════ 02 ═══════════════ -->
@@ -458,6 +471,58 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
       <p><b>Dikkat:</b> Günlük dilde "rastgele" çoğu zaman "gelişigüzel, aklıma gelen" anlamında kullanılır. İstatistikteki rastgele seçim <b>planlıdır</b>: herkesin numarası listededir ve seçimi siz değil, kura (zar, rastgele sayı, Excel'de RASTGELE işlevi) yapar. Koridorda "rastgele" durdurduğunuz kişiler kolayda örneklemdir. Çünkü kimi durduracağınızı siz seçersiniz.</p>
     </div>
   </details>
+
+  <h3>Örnekleme yöntemleri: bilimsel olarak nasıl seçilir?</h3>
+  <p class="lead">Yöntemler iki aileye ayrılır. <b>Olasılıklı</b> yöntemlerde evrendeki herkesin seçilme şansı bilinir ve sıfırdan büyüktür; seçimi kura yapar. Bu yüzden sonuç evrene genellenebilir ve şansın payı hesaplanabilir (Bölüm 10). <b>Olasılıksız</b> yöntemlerde kimin seçileceğine kolaylık ya da araştırmacı karar verir; seçilme şansı bilinmez, genelleme sınırlıdır.</p>
+  <div class="tw">
+    <table>
+      <caption style="padding:12px 14px 4px">Tablo 3. Örnekleme yöntemleri ve hastane örnekleri</caption>
+      <thead><tr><th>Yöntem</th><th>Nasıl seçilir?</th><th>Hastane örneği</th></tr></thead>
+      <tbody>
+        <tr><td colspan="3" style="background:var(--tealbg)"><b>Olasılıklı yöntemler</b> (kura ile; evrene genellenebilir)</td></tr>
+        <tr><td><b>Basit rastgele</b></td><td>Listedeki herkese numara verilir, kura ile n kişi çekilir.</td><td>Yıl içinde başvuran 2.400 hastanın listesinden Excel'in RASTGELE işleviyle 100 dosya seçmek.</td></tr>
+        <tr><td><b>Sistematik</b></td><td>Listeden her k'ıncı kişi alınır; başlangıç kura ile belirlenir.</td><td>2.400 / 100 = 24. Kura 7'yi gösterdi: 7., 31., 55. … dosyalar. (Listede düzenli bir tekrar varsa, ör. her 7. kayıt pazar günü, dikkat.)</td></tr>
+        <tr><td><b>Tabakalı</b></td><td>Evren önce gruplara (tabakalara) ayrılır, her gruptan payı kadar kişi kura ile seçilir.</td><td>Acil Servis hastaların %25'i ise 100 kişilik örneklemin 25'i Acil'den, Kardiyoloji %26 ise 26'sı Kardiyoloji'den kura ile seçilir. Küçük birimler de temsil edilir.</td></tr>
+        <tr><td><b>Küme</b></td><td>Kişiler yerine gruplar (servis, mahalle, okul) kura ile seçilir; seçilen gruplardaki herkese ya da bir kısmına sorulur.</td><td>İldeki 25 aile sağlığı merkezinden 5'ini kura ile seçip o merkezlerin bütün ebelerine anket yapmak. Ucuzdur; ama aynı kümedekiler birbirine benzediği için daha çok kişi gerekir.</td></tr>
+        <tr><td colspan="3" style="background:var(--pinkbg)"><b>Olasılıksız yöntemler</b> (seçimi kolaylık ya da araştırmacı yapar; genelleme sınırlı)</td></tr>
+        <tr><td><b>Kolayda</b></td><td>Ulaşması kolay olanlar seçilir.</td><td>Poliklinik önündeki ilk 10 hasta; sosyal medyada paylaşılan anket.</td></tr>
+        <tr><td><b>Amaçlı</b></td><td>Araştırmacı konuyu en iyi anlatabilecek kişileri bilerek seçer.</td><td>Nadir bir hastalığı olan 12 hastayla derinlemesine görüşme (nitel araştırma).</td></tr>
+        <tr><td><b>Kota</b></td><td>Gruplar için sayı belirlenir; sayılar kolayda yolla doldurulur.</td><td>"50 kadın, 50 erkek" kotası; ama kotayı dolduran kişileri yine anketçi seçer.</td></tr>
+        <tr><td><b>Kartopu</b></td><td>Her katılımcı yeni katılımcı önerir.</td><td>Listesi olmayan gruplar: ör. tedavi arayışındaki madde kullanıcıları.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="not">Seçim anketleri genellikle <b>çok aşamalı</b> yapılır: önce mahalleler (tabakalara göre) kura ile, sonra o mahallelerden haneler, sonra hanedeki kişi seçilir. VTA Bölüm 9'da kura, sistematik ve tabakalı seçimi Excel'de uyguluyoruz.</p>
+
+  <div class="ikili">
+    <div class="card" style="gap:8px">
+      <b style="font-size:20px">Bilimsel seçim: 4 adım</b>
+      <ol style="font-size:18px;line-height:1.55;margin:0;padding-left:22px">
+        <li><b>Evreni tanımla:</b> kim, nerede, ne zaman? ("2026'da hastanemize başvuran 18 yaş üstü hastalar")</li>
+        <li><b>Listeyi bul:</b> seçimi hangi kayıttan yapacaksın? Listede olmayan kim? (Sayfa 02)</li>
+        <li><b>Olasılıklı bir yöntem seç:</b> basit rastgele, sistematik, tabakalı ya da küme. Seçimi sen değil, kura yapsın.</li>
+        <li><b>Kaç kişi gerektiğini hesapla</b> (Bölüm 10) ve yanıt vermeyenleri say, raporla.</li>
+      </ol>
+    </div>
+    <div class="card" style="gap:8px;background:var(--pinkbg)">
+      <b style="font-size:20px">Kolayda örneklem ne zaman kabul edilir?</b>
+      <ul style="font-size:18px;line-height:1.55;margin:0;padding-left:22px">
+        <li><b>Amaç genellemek değilse:</b> pilot çalışma, anket formunu deneme, keşif amaçlı ön çalışma, sınıf alıştırması.</li>
+        <li><b>Örneklem açıkça tanımlanırsa:</b> kimler, nerede, ne zaman, kaç kişi, kaç kişi katılmayı reddetti.</li>
+        <li><b>Sonuç yalnızca ulaşılan grup için söylenirse:</b> "Mart ayında göğüs polikliniğine başvuran 60 hastada…" doğru; "hastalarımızda…" yanlış.</li>
+        <li><b>Örneklem bilinen evren bilgileriyle karşılaştırılırsa</b> (yaş, cinsiyet, birim dağılımı) ve farklar yazılırsa.</li>
+        <li><b>Sınırlılıklarda belirtilirse:</b> sonucun hangi yöne kayabileceği tartışılır.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Hangi yöntem?</h3>
+  <p class="lead">Her durumda kullanılan örnekleme yöntemini seç.</p>
+  <div class="btns" style="justify-content:space-between">
+    <span class="rozet" id="b3y-skor">Doğru: 0 / 7</span>
+    <button class="btn" id="b3y-reset">↺ Baştan başla</button>
+  </div>
+  <div id="b3-yontem" style="display:flex;flex-direction:column;gap:12px"></div>
 </section>
 
 <!-- ═══════════════ 04 ═══════════════ -->
@@ -466,20 +531,31 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 
   <div class="dark quiz" data-c="1">
     <div class="lab">ÖNCE TAHMİN ET</div>
-    <div class="q">Bir şirket İstanbul'da (milyonlarca seçmen) 1.000 kişiyle, Isparta'da (birkaç yüz bin seçmen) yine 1.000 kişiyle, ikisini de kura ile seçerek anket yapıyor. Hangi anket daha kesin sonuç verir?</div>
+    <div class="q">Bir şirket İstanbul'da (milyonlarca seçmen) 1.000 kişiyle, Isparta'da (birkaç yüz bin seçmen) yine 1.000 kişiyle, iki ilde de kişileri <b>seçmen listesinden kura ile</b> seçerek anket yapıyor. Hangi anket daha kesin sonuç verir?</div>
     <div class="opts">
       <button class="opt">Isparta anketi: evrenin daha büyük bir parçasına sorulmuş</button>
       <button class="opt">İkisi yaklaşık aynı kesinlikte</button>
       <button class="opt">İstanbul anketi: büyük şehir daha çeşitli</button>
     </div>
     <div class="fb">
-      <p><b class="etiket"></b> Şaşırtıcı ama doğru: kesinliği <b>evrenin büyüklüğü değil, örneklemin büyüklüğü</b> belirler. Çorbayı hatırla: kazan iki kat büyük diye iki kaşık tatmazsın; iyi karıştırılmışsa yine bir kaşık yeter. (Örneklem evrenin küçük bir parçası olduğu sürece bu doğrudur.)</p>
+      <p><b class="etiket"></b> Şaşırtıcı ama doğru: kesinliği <b>evrenin büyüklüğü değil, örneklemin büyüklüğü</b> belirler. Çorbayı hatırla: kazan iki kat büyük diye iki kaşık tatmazsın; iyi karıştırılmışsa yine bir kaşık yeter. (Örneklem evrenin küçük bir parçası olduğu sürece bu doğrudur.) Dikkat: bu sonuç "kura ile seçildiyse" geçerlidir; meydanda durup sormak ya da tek mahallede sormak başka bir sorundur (aşağıda).</p>
       <button class="btn reset">↺ Baştan başla</button>
     </div>
   </div>
 
+  <h3>İki farklı soru: evren mi büyüdü, örneklem mi?</h3>
+  <div class="tw">
+    <table>
+      <caption style="padding:12px 14px 4px">Tablo 4. Evrenin büyümesi ile örneklemin büyümesi aynı şey değil</caption>
+      <thead><tr><th>Karşılaştırma</th><th>Ne değişti?</th><th>Sonuç</th></tr></thead>
+      <tbody>
+        <tr><td>İstanbul'da 1.000 kişi ↔ Isparta'da 1.000 kişi</td><td>Evrenin büyüklüğü</td><td><b style="color:var(--teal)">Aynı kesinlik.</b> Kazan büyüdü diye daha çok kaşık gerekmez.</td></tr>
+        <tr><td>İstanbul'da 1.000 kişi ↔ İstanbul'da 4.000 kişi</td><td>Örneklemin büyüklüğü</td><td><b style="color:var(--teal)">4.000 kişilik anket daha az şaşar.</b> "4 kat örneklem, yarı oynama" kuralı bunu anlatır.</td></tr>
+      </tbody>
+    </table>
+  </div>
   <h3>Anket laboratuvarı</h3>
-  <p class="lead">Kurgusal bir seçimde A partisinin <b>gerçek oyu %52</b>. Anketçi bunu bilmiyor; kura ile seçtiği kişilere soruyor. Her satırda farklı büyüklükte örneklemle yapılmış anketler var. Her nokta bir anket. Önce tahmin et, sonra anketleri çalıştır.</p>
+  <p class="lead">Kurgusal bir seçimde A partisinin <b>gerçek oyu %52</b>. Anketçi bunu bilmiyor; kura ile seçtiği kişilere soruyor. Her satırda farklı büyüklükte örneklemle yapılmış anketler var. Her nokta bir anket. Önce tahmin et, sonra anketleri çalıştır. Anketler biriktikten sonra <b>bir satıra dokun</b>: o satırın ne anlattığı altta açılır.</p>
   <div class="card quiz" data-c="1">
     <div class="q">Örneklemi 4 katına çıkarırsak (ör. 100 kişiden 400 kişiye) anket sonuçlarının dağınıklığı ne olur?</div>
     <div class="opts">
@@ -488,7 +564,7 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
       <button class="opt">Değişmez</button>
     </div>
     <div class="fb">
-      <p><b class="etiket"></b> Dağınıklık örneklem büyüklüğünün <b>kareköküyle</b> azalır: 4 kat örneklem → √4 = 2 → dağınıklık yarıya iner. Aşağıdaki satırlarda SS değerlerine bak: 25 → 100 → 400 → 1.600 kişi; her adımda SS yaklaşık yarıya iniyor.</p>
+      <p><b class="etiket"></b> Dağınıklık örneklem büyüklüğünün <b>kareköküyle</b> azalır: 4 kat örneklem → √4 = 2 → dağınıklık yarıya iner. Aşağıdaki satırlarda SS değerlerine bak: 25 → 100 → 400 → 1.600 kişi; her adımda SS yaklaşık yarıya iniyor. Noktaların ortası hep %52'de kalır; daralan, noktaların yayıldığı alandır.</p>
       <button class="btn reset">↺ Baştan başla</button>
     </div>
   </div>
@@ -499,14 +575,48 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
         <button class="btn tur" id="b4-yuz">Her satıra 100 anket</button>
         <button class="btn" id="b4-reset">↺ Baştan başla</button>
       </div>
-      <span class="not">Teal çizgi: gerçek oy (%52) · turuncu kesikli: %50 (solunda kalan anket "B önde" der)</span>
+      <span class="not">Teal çizgi: gerçek oy (%52) · turuncu kesikli: %50. Gerçekte A önde; %50'nin solunda kalan anket yanlışlıkla "B önde" der.</span>
     </div>
     <div id="b4-satirlar" style="display:flex;flex-direction:column;gap:10px"></div>
+    <p class="sonuc" id="b4-yorum">Önce anketleri çalıştır, sonra bir satıra dokun: o satırın yorumu burada açılır.</p>
   </div>
+  <div class="card" style="gap:10px">
+    <b style="font-size:21px">Tahmin değişmez, şaşma payı daralır</b>
+    <p style="font-size:18px;line-height:1.55;margin:0">Gerçek oy %52 ise 100 kişilik anketler de 400 kişilik anketler de <b>ortalamada %52</b> bulur. Örneklemi büyütmek tahmini başka bir yere taşımaz. Değişen, <b>tek bir anketin gerçekten ne kadar uzağa düşebileceğidir</b>. Buna <b>oynama</b> diyoruz.</p>
+    <p style="font-size:18px;line-height:1.55;margin:0">Çorbada: iyi karıştırılmış kazandan çay kaşığı da alsan kepçe de alsan ortalama tuzluluk aynıdır. Ama çay kaşığına şans eseri 3 tane de gelebilir 20 tane de; kepçe hep kazana çok yakın çıkar. Kepçe "daha doğru tuz" vermez, <b>daha az şaşar</b>.</p>
+  </div>
+  <div class="tw">
+    <table>
+      <caption style="padding:12px 14px 4px">Tablo 5. Gerçek oy %52 iken anketlerin yaklaşık %95'inin düştüğü aralık</caption>
+      <thead><tr><th class="sag">Kişi sayısı</th><th>Anketlerin düştüğü aralık</th><th class="sag">Aralığın genişliği</th></tr></thead>
+      <tbody>
+        <tr><td class="sag">100</td><td>%42 – %62</td><td class="sag">20 puan</td></tr>
+        <tr><td class="sag">400</td><td>%47 – %57</td><td class="sag">10 puan (yarısı)</td></tr>
+        <tr><td class="sag">1.600</td><td>%49,5 – %54,5</td><td class="sag">5 puan (yine yarısı)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="lead">"Oynamanın yarıya inmesi" tam olarak budur: 100 kişilik bir anket gerçekten 10 puana kadar sapabilir, 400 kişilik bir anket 5 puan civarında. Laboratuvarda gördüğün tam olarak bu: satırlar aşağı indikçe noktalar %52 etrafında daralıyor.</p>
+
+  <details class="derin">
+    <summary>Daha derine: Meydanda 1.000 kişi, tek mahallede 1.000 kişi, her semtten kura… Fark var mı?</summary>
+    <div class="ic">
+      <p>Çok fark var; ama bu fark <b>kaç kişiye</b> sorulduğuyla değil, <b>nasıl seçildikleriyle</b> ilgilidir.</p>
+      <ul>
+        <li><b>Meydanda durmak:</b> Kolayda örneklemdir. Meydana o saatte gelenler (çalışmayanlar, gençler, merkezde oturanlar) seçilir; evde kalanların şansı yoktur.</li>
+        <li><b>Tek bir mahalle:</b> O mahallenin gelir düzeyi, yaşı, siyasi eğilimi bütün ili temsil etmez. Sonuç tek yöne kayar.</li>
+        <li><b>Her semtten eşit 100 kişi:</b> Küçük semtler fazla, kalabalık semtler az temsil edilir. Ya her semtten <b>nüfusu oranında</b> kişi seçilir ya da sonuçlar sonradan nüfusa göre ağırlıklandırılır.</li>
+        <li><b>Doğrusu:</b> Semtler tabaka yapılır, her semtten nüfusu oranında kişi seçmen listesinden kura ile çekilir (tabakalı örnekleme, Sayfa 03).</li>
+      </ul>
+      <p>Meydanda 1.000 yerine 10.000 kişiye sormak bu kaymayı <b>düzeltmez</b>; yalnızca yanlış sonucu daha "kesin" gösterir. "4 kat örneklem, yarı oynama" kuralı ancak çorba iyi karıştırıldıktan, yani kura ile seçildikten sonra geçerlidir. Bunun en ünlü örneği bir sonraki sayfada.</p>
+    </div>
+  </details>
+
   <div class="dark">
     <div class="lab">AKILDA KALSIN</div>
     <div class="big">Örneklem 4 kat büyürse oynama yarıya iner.</div>
-    <p>Bu yüzden ciddi seçim anketleri genellikle <b>1.000–3.000 kişi</b> ile yapılır. 2.000 kişiden 8.000 kişiye çıkmak maliyeti 4 katına çıkarır ama oynamayı ancak yarıya indirir. Bir noktadan sonra para, örneklemi büyütmeye değil, <b>seçimi iyi yapmaya</b> harcanmalıdır.</p>
+    <p><b>Oynama:</b> tek bir anketin gerçek değerden tipik olarak ne kadar uzağa düştüğü (laboratuvarda SS ile ölçtük). Tahminin merkezi değişmez; değişen, bir anketin ne kadar şaşabileceğidir.</p>
+    <p>Bu yüzden ciddi seçim anketleri genellikle <b>1.000–3.000 kişi</b> ile yapılır. 2.000 kişilik bir anket genellikle gerçeğin yaklaşık ±2 puan yakınına düşer. 8.000 kişiye çıkmak maliyeti 4 katına çıkarır ama bunu ancak ±1 puana indirir. Bir noktadan sonra para, örneklemi büyütmeye değil, <b>seçimi iyi yapmaya</b> harcanmalıdır.</p>
   </div>
 
   <details class="derin">
@@ -663,7 +773,7 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
   </div>
   <div class="tw">
     <table>
-      <caption style="padding:12px 14px 4px">Tablo 3. Örneklemden gelen hata türleri</caption>
+      <caption style="padding:12px 14px 4px">Tablo 6. Örneklemden gelen hata türleri</caption>
       <thead><tr><th>Hata türü</th><th>Nereden gelir?</th><th>Örneklem büyürse?</th><th>Örnek</th></tr></thead>
       <tbody>
         <tr><td><b>Örnekleme hatası</b></td><td>Şans: seçilenler evrenden biraz farklı çıkar</td><td><b style="color:var(--teal)">Küçülür</b></td><td>Kazandan alınan kaşıkların 9, 14, 12 tuz tanesi göstermesi</td></tr>
@@ -856,7 +966,16 @@ const PAGES = [['01', 'Neden örneklem?'], ['02', 'Evren, liste, örneklem'], ['
     c.dataset.x = x; c.dataset.y = y; c.style.transform = `translate(${x}px,${y}px)`;
   });
   const say = () => noktalar.filter(c => { const dx = (c.dataset.x - K.cx) / K.rx, dy = (c.dataset.y - K.cy) / K.ry; return dx * dx + dy * dy <= 1; }).length;
-  function sifirla() { karisik = false; gecmis = []; yerlestir(true); $('#kasik').style.display = 'none'; $('#kasik-sonuc').textContent = 'Kazan hazır. Tuz dipte duruyor.'; $('#kasik-acik').innerHTML = 'Kazanda 160 tuz tanesi var. Kazan karıştırılmışsa bir kaşığa ortalama <b>12</b> tane düşer.'; $('#gecmis-kutu').classList.add('gizli'); }
+  function sifirla() { karisik = false; gecmis = []; yerlestir(true); $('#kasik').style.display = 'none'; $('#kasik-sonuc').textContent = 'Kazan hazır. Tuz dipte duruyor.'; $('#kasik-acik').innerHTML = 'Kazanda 160 tuz tanesi var. Kazan karıştırılmışsa bir kaşığa ortalama <b>12</b> tane düşer.'; $('#gecmis-kutu').classList.add('gizli'); kasikIst(); }
+  function kasikIst() {
+    const n = gecmis.length, sir = [...gecmis].sort((a, b) => a - b);
+    const med = n % 2 ? sir[(n - 1) / 2] : (sir[n / 2 - 1] + sir[n / 2]) / 2;
+    $('#ki-ort').textContent = n ? fmt(ort(gecmis)) : '—';
+    $('#ki-med').textContent = n ? fmt(med, Number.isInteger(med) ? 0 : 1) : '—';
+    const s = n > 1 ? ss(gecmis) : NaN;
+    $('#ki-ss').textContent = isNaN(s) ? '—' : fmt(s);
+    $('#ki-var').textContent = isNaN(s) ? '—' : fmt(s * s);
+  }
   $('#kasik-tat').onclick = () => {
     $('#kasik').style.display = '';
     const n = say();
@@ -864,6 +983,7 @@ const PAGES = [['01', 'Neden örneklem?'], ['02', 'Evren, liste, örneklem'], ['
     else {
       gecmis.push(n); $('#gecmis-kutu').classList.remove('gizli');
       $('#gecmis').innerHTML = gecmis.map(x => `<span>${x}</span>`).join('');
+      kasikIst();
       $('#kasik-sonuc').textContent = `Kaşıkta ${n} tuz tanesi.`;
       $('#kasik-acik').innerHTML = gecmis.length < 3 ? 'Beklenen yaklaşık <b>12</b>. Kaşık artık kazanın küçük bir kopyası. Bir kez daha <b>karıştır</b> ve tat: sonuç biraz değişecek.'
         : `Kaşıkların ortalaması <b>${fmt(ort(gecmis))}</b> tane; kazanın geneline göre beklenen yaklaşık 12. Karıştırılmış kazanda bir kaşık genellikle 7 ile 17 arasında tane gösterir; hiçbiri 0 değil. Kaşıktan kaşığa bu oynamaya <b>örnekleme hatası</b> denir.`;
@@ -965,12 +1085,23 @@ const bIndex = b => BIRIM.findIndex(x => x[0] === b);
   ciz();
 })();
 
+/* ───────── 03b · yöntem sınıflama ───────── */
+siniflaKart('#b3-yontem', '#b3y-skor', '#b3y-reset', ['Basit rastgele', 'Sistematik', 'Tabakalı', 'Küme', 'Kolayda', 'Kota'], [
+  ['Hastane kayıt listesindeki 3.000 hastaya numara verildi; Excel\'in RASTGELE işleviyle 150 numara çekildi.', 0, 'Herkesin seçilme şansı eşit ve seçimi kura yapıyor.'],
+  ['Taburcu listesinden kura ile 4. hasta seçildi; sonra her 20. hasta alındı (4., 24., 44. …).', 1, 'Başlangıç kura ile, sonrası sabit aralıkla.'],
+  ['Hemşirelerin %60\'ı dahili, %40\'ı cerrahi birimlerde çalışıyor. Dahili birimlerden 60, cerrahi birimlerden 40 hemşire kura ile seçildi.', 2, 'Evren önce iki tabakaya ayrıldı; her tabakadan payı kadar kişi kura ile seçildi.'],
+  ['İldeki 25 aile sağlığı merkezinden 5\'i kura ile seçildi; seçilen merkezlerdeki bütün ebelere anket yapıldı.', 3, 'Kişiler değil merkezler (kümeler) kura ile seçildi; seçilen kümelerde herkese soruldu.'],
+  ['Anketçi AVM girişinde durdu; durmayı kabul eden 200 kişiye sordu.', 4, 'Kimin seçileceğini kolaylık belirledi. AVM\'ye gelmeyenlerin şansı yok.'],
+  ['Anketçiye "50 kadın, 50 erkek; yarısı 40 yaş altı" dendi; anketçi bu sayıları sokakta karşılaştığı kişilerle doldurdu.', 5, 'Grupların sayısı tutuyor ama kişileri kura değil anketçi seçti. Kota, kolayda örneklemin düzenli bir türüdür.'],
+  ['Sosyal medyada paylaşılan sağlık anketine 1.200 kişi katıldı.', 4, 'Büyük sayı yanıltmasın: anketi gören ve doldurmak isteyenler katıldı. Gönüllü yanıt da içeren bir kolayda örneklem.']
+]);
+
 /* ───────── 04 · anket laboratuvarı ───────── */
 (function b4() {
   const NLER = [25, 100, 400, 1600], P = 0.52, MIN = 20, MAX = 84;
   const sonuc = NLER.map(() => []);
   const kap = $('#b4-satirlar');
-  kap.innerHTML = NLER.map((n, i) => `<div class="satir"><div style="display:flex;flex-direction:column;gap:4px"><span class="n">n = ${fmt(n, 0)}</span><span class="ist" id="b4-ist-${i}"></span></div><div class="svgkutu" style="padding:4px"><svg id="b4-svg-${i}" viewBox="0 0 760 134" role="img" aria-label="${n} kişilik anketlerin sonuçları"></svg></div></div>`).join('');
+  kap.innerHTML = NLER.map((n, i) => `<div class="satir" data-i="${i}" style="cursor:pointer;border-radius:12px"><div style="display:flex;flex-direction:column;gap:4px"><span class="n">n = ${fmt(n, 0)}</span><span class="ist" id="b4-ist-${i}"></span></div><div class="svgkutu" style="padding:4px"><svg id="b4-svg-${i}" viewBox="0 0 760 134" role="img" aria-label="${n} kişilik anketlerin sonuçları"></svg></div></div>`).join('');
   let X;
   const anket = n => { let k = 0; for (let i = 0; i < n; i++) if (Math.random() < P) k++; return k / n * 100; };
   function ciz() {
@@ -989,12 +1120,29 @@ const bIndex = b => BIRIM.findIndex(x => x[0] === b);
       const ist = $('#b4-ist-' + i);
       if (!d.length) { ist.textContent = 'Henüz anket yok.'; return; }
       const s = ss(d), bOnde = d.filter(v => v < 50).length, yakin = d.filter(v => Math.abs(v - 52) <= 3).length;
-      ist.innerHTML = `${d.length} anket<br>SS: <b>${isNaN(s) ? '—' : fmt(s) + ' puan'}</b><br>"B önde": <b>${bOnde}</b><br>Gerçeğe ±3 puan: <b>${yakin}</b>`;
+      ist.innerHTML = `${d.length} anket<br>SS (oynama): <b>${isNaN(s) ? '—' : fmt(s) + ' puan'}</b><br>Yanlışlıkla "B önde": <b>${bOnde} / ${d.length}</b><br>Gerçeğe 3 puandan yakın: <b>${yakin} / ${d.length}</b>`;
     });
+    yorumla();
   }
+  const YORUM = [
+    'Bu büyüklükteki anketler kazananı bulmakta yazı turadan pek iyi değil: beklenen, her 10 anketten yaklaşık 4\'ünün yanlış kazananı göstermesi. Noktalar ekranın neredeyse bir ucundan öbür ucuna saçılıyor.',
+    'Örneklem 25\'ten 100\'e, yani 4 katına çıktı; SS yaklaşık yarıya indi (beklenen ≈ 5 puan). Yine de her 3 anketten yaklaşık 1\'i yanlış kazananı gösterir: %52\'ye %48 gibi yakın bir yarışta 100 kişi yetmez.',
+    'Yine 4 kat büyüdü, SS yine yarıya indi (beklenen ≈ 2,5 puan). Yanlış kazanan gösteren anketler 5\'te 1\'e düştü; anketlerin çoğu gerçeğe 3 puandan yakın.',
+    'SS ≈ 1,2 puan. Anketlerin neredeyse hepsi %49–55 arasında; yanlış kazanan gösteren anket 100\'de 5 civarına düştü. Ama dikkat: 400\'den 1.600\'e çıkmak 4 kat maliyetle yalnızca yarı oynama kazandırdı.'
+  ];
+  let secili = -1;
+  function yorumla() {
+    $$('.satir', kap).forEach(k => k.style.background = +k.dataset.i === secili ? 'var(--tealbg)' : '');
+    if (secili < 0) return;
+    const d = sonuc[secili], n = NLER[secili];
+    if (!d.length) { $('#b4-yorum').innerHTML = `<b>n = ${fmt(n, 0)}:</b> Bu satırda henüz anket yok. Önce <b>Her satıra 100 anket</b> düğmesine bas.`; return; }
+    const bOnde = d.filter(v => v < 50).length, yakin = d.filter(v => Math.abs(v - 52) <= 3).length;
+    $('#b4-yorum').innerHTML = `<b>${fmt(n, 0)} kişilik anketler:</b> ${d.length} anketin sonuçları %${fmt(Math.min(...d), 0)} ile %${fmt(Math.max(...d), 0)} arasına dağıldı. ${bOnde} tanesi yanlışlıkla "B önde" dedi; ${yakin} tanesi gerçeğe (%52) 3 puandan yakın düştü. ${YORUM[secili]}`;
+  }
+  kap.addEventListener('click', e => { const k = e.target.closest('.satir'); if (!k) return; secili = +k.dataset.i; yorumla(); });
   $('#b4-bir').onclick = () => { NLER.forEach((n, i) => sonuc[i].push(anket(n))); ciz(); };
   $('#b4-yuz').onclick = () => { NLER.forEach((n, i) => { for (let k = 0; k < 100; k++) sonuc[i].push(anket(n)); }); ciz(); };
-  $('#b4-reset').onclick = () => { sonuc.forEach(d => d.length = 0); ciz(); };
+  $('#b4-reset').onclick = () => { sonuc.forEach(d => d.length = 0); secili = -1; $('#b4-yorum').innerHTML = 'Önce anketleri çalıştır, sonra bir satıra dokun: o satırın yorumu burada açılır.'; ciz(); };
   CIZ.push(ciz);
   ciz();
 })();
