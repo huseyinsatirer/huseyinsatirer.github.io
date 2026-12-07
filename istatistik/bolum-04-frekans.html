@@ -29,6 +29,8 @@ b{font-weight:700}
 .navbtn{flex-shrink:0;font-size:16px;font-weight:700;padding:9px 12px;border-radius:999px;border:2px solid var(--navy);background:transparent;color:var(--navy)}
 .navbtn.dolu{background:var(--navy);color:var(--cream)}
 .navbtn[disabled]{opacity:.35;cursor:default}
+.evbtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none}.evbtn:hover{color:var(--orange)}
+@media (max-width:760px){.evbtn .ev-yazi{display:none}.evbtn{padding:9px 10px}}
 .pills{flex:1 1 auto;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
 .pills::-webkit-scrollbar{display:none}
 .pill{flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:700;padding:8px 12px;border-radius:999px;border:1.5px solid var(--line2);background:transparent;color:var(--navy);white-space:nowrap}
@@ -220,6 +222,7 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 <body>
 <div class="top" data-noprint>
   <div class="top-in">
+    <a class="navbtn evbtn" href="./" title="Ders ana sayfası: bütün bölümler" aria-label="Ders ana sayfası"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-5.5h3V20h5V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ev-yazi">Ana sayfa</span></a>
     <button class="navbtn" id="geri" aria-label="Önceki sayfa">←<span style="padding-left:4px">Önceki</span></button>
     <div class="pills" id="pills"></div>
     <button class="navbtn dolu" id="ileri" aria-label="Sonraki sayfa">Sonraki →</button>
