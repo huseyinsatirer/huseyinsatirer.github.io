@@ -29,6 +29,8 @@ b{font-weight:700}
 .navbtn{flex-shrink:0;font-size:16px;font-weight:700;padding:9px 12px;border-radius:999px;border:2px solid var(--navy);background:transparent;color:var(--navy)}
 .navbtn.dolu{background:var(--navy);color:var(--cream)}
 .navbtn[disabled]{opacity:.35;cursor:default}
+.evbtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none}.evbtn:hover{color:var(--orange)}
+@media (max-width:760px){.evbtn .ev-yazi{display:none}.evbtn{padding:9px 10px}}
 .pills{flex:1 1 auto;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
 .pills::-webkit-scrollbar{display:none}
 .pill{flex-shrink:0;font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:700;padding:8px 12px;border-radius:999px;border:1.5px solid var(--line2);background:transparent;color:var(--navy);white-space:nowrap}
@@ -212,11 +214,34 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 .kelime:hover{background:var(--sand)}
 
 </style>
+<style>
+.ilce{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.mah{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.mah-ad{font-size:15px;font-weight:700;display:flex;justify-content:space-between;gap:8px}
+.mah-ad span{font-family:'JetBrains Mono',monospace;font-weight:500;color:var(--ink2)}
+.sokak{display:grid;grid-template-columns:repeat(10,11px);gap:3px;padding:2px;border-radius:5px}
+.sokak.kume{outline:2.5px solid var(--purple);outline-offset:1px}
+.secmen{width:11px;height:11px;border-radius:999px;background:#D9D2C3;transition:background .2s,transform .2s}
+.secmen.a{background:var(--teal)}.secmen.b{background:var(--orange)}
+.ilce.gercek .secmen{opacity:.35}.ilce.gercek .secmen.sec{opacity:1}
+.secmen.sec{transform:scale(1.25);box-shadow:0 0 0 1.5px var(--navy)}
+.meydan{font-size:13px;font-weight:700;color:var(--orange-d)}
+.yontemler{display:flex;flex-wrap:wrap;gap:8px}
+.yontemler button{font-size:16px;font-weight:700;padding:8px 13px;border-radius:12px;border:2px solid var(--line);background:#FFFFFF;color:var(--navy)}
+.yontemler button.su{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.yontemler button.ol{border-color:var(--teal)}.yontemler button.olz{border-color:var(--orange)}
+.ykart{border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:17px;line-height:1.5}
+.ykart b.bas{font-size:20px}
+.ykart .sat{display:grid;grid-template-columns:110px 1fr;gap:8px}
+.ykart .sat span:first-child{font-weight:700;color:var(--ink2)}
+@media (max-width:620px){.ykart .sat{grid-template-columns:1fr;gap:2px}}
+</style>
 </head>
 <body>
 
 <div class="top" data-noprint>
   <div class="top-in">
+    <a class="navbtn evbtn" href="./" title="Ders ana sayfası: bütün bölümler" aria-label="Ders ana sayfası"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-5.5h3V20h5V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ev-yazi">Ana sayfa</span></a>
     <button class="navbtn" id="geri" aria-label="Önceki sayfa">←<span style="padding-left:4px">Önceki</span></button>
     <div class="pills" id="pills"></div>
     <button class="navbtn dolu" id="ileri" aria-label="Sonraki sayfa">Sonraki →</button>
@@ -471,8 +496,66 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
       <p><b>Dikkat:</b> Günlük dilde "rastgele" çoğu zaman "gelişigüzel, aklıma gelen" anlamında kullanılır. İstatistikteki rastgele seçim <b>planlıdır</b>: herkesin numarası listededir ve seçimi siz değil, kura (zar, rastgele sayı, Excel'de RASTGELE işlevi) yapar. Koridorda "rastgele" durdurduğunuz kişiler kolayda örneklemdir. Çünkü kimi durduracağınızı siz seçersiniz.</p>
     </div>
   </details>
+  <p class="lead">Kura tek bir yöntem değildir: listeden düz kura, her k'ıncı kişi, önce gruplara ayırıp sonra kura… Bir sonraki sayfada bütün örnekleme yöntemlerini bir seçim anketinde tek tek deneyeceğiz.</p>
+</section>
 
-  <h3>Örnekleme yöntemleri: bilimsel olarak nasıl seçilir?</h3>
+<!-- ═══════════════ 04 · YÖNTEMLER ═══════════════ -->
+<section class="page" data-p="3">
+  <div class="sh"><span class="no">04</span><h2>Örnekleme yöntemleri: kimi, nasıl seçeceğiz?</h2></div>
+  <p class="lead">Bir önceki sayfada kolayda seçimle kurayı karşılaştırdık. Şimdi kuranın farklı biçimlerini ve kolayda seçimin "düzenli görünen" türlerini tanıyacağız. Örneğimiz bir seçim anketi; her yöntemin bir de hastane karşılığını vereceğiz.</p>
+
+  <div class="dark quiz" data-c="1">
+    <div class="lab">ÖNCE TAHMİN ET</div>
+    <div class="q">Bir ilçede seçim anketi yapılacak. Hangisi gerçek sonuca daha yakın çıkar?</div>
+    <div class="opts">
+      <button class="opt">Meydanda durup önünden geçen 1.000 kişiye sormak</button>
+      <button class="opt">Seçmen listesinden kura ile seçilen 100 kişiye sormak</button>
+      <button class="opt">İkisi aynı: önemli olan kişi sayısı</button>
+    </div>
+    <div class="fb">
+      <p><b class="etiket"></b> Meydandan geçenler ilçenin bir parçasıdır: merkezde oturanlar, o saatte dışarıda olanlar. Köydekilerin, sanayide çalışanların seçilme şansı yoktur. 100 kişilik kura örneklemi daha çok şaşar ama <b>doğru yerin etrafında</b> şaşar. Aşağıdaki laboratuvarda "Kolayda (meydan)" ile "Basit rastgele"yi karşılaştır.</p>
+      <button class="btn reset">↺ Baştan başla</button>
+    </div>
+  </div>
+
+  <h3>Örnekköy seçim laboratuvarı</h3>
+  <p class="lead">Örnekköy kurgusal bir ilçe: <b>400 seçmen</b>, dört mahalle, her mahalle sokaklara bölünmüş. Seçimde A partisinin <b>gerçek oyu %48</b>, yani B önde. Anketçi bunu bilmiyor ve <b>40 kişiye</b> sorabiliyor. Bir yöntem seç: kimlerin seçildiğini haritada, sonucun ne çıktığını sağda göreceksin.</p>
+
+  <div class="card">
+    <div class="tag">Dummy (kurgusal) veriler — Örnekköy, 400 seçmen</div>
+    <div class="yontemler" id="yt-dugmeler"></div>
+    <div class="grid" style="--min:330px;gap:20px;align-items:start">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="ilce" id="yt-ilce"></div>
+        <div class="not"><span style="color:var(--teal);font-weight:700">●</span> A partisi · <span style="color:var(--orange);font-weight:700">●</span> B partisi · <span style="color:#B5AD9C;font-weight:700">●</span> sorulmadı (oyu bilinmiyor) · mor çerçeve: küme olarak seçilen sokak</div>
+        <label class="not" style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="yt-gercek"> Gerçeği göster (herkesin oyu; anketçi bunu bilmez)</label>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div class="ykart" id="yt-kart" style="background:var(--sand)">Yukarıdan bir yöntem seç.</div>
+        <div class="ikili" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+          <div class="ozet-kutu" style="background:var(--tealbg)"><span class="sayi" id="yt-sonuc">—</span><span class="ne" id="yt-sonuc-ne">Bu örneklemde A partisi</span></div>
+          <div class="ozet-kutu" style="background:var(--cream);border:1.5px solid var(--line)"><span class="sayi">%48</span><span class="ne">Gerçek oy (evren değeri)</span></div>
+        </div>
+        <p class="not" id="yt-mah">Örneklemin mahallelere dağılımı burada görünecek.</p>
+        <div class="btns">
+          <button class="btn dolu" id="yt-bir">Aynı yöntemle yeniden seç</button>
+          <button class="btn" id="yt-elli">Bu yöntemle 50 kez</button>
+          <button class="btn mor" id="yt-hepsi">Her yöntemle 50'şer kez</button>
+          <button class="btn" id="yt-reset">↺ Baştan başla</button>
+        </div>
+      </div>
+    </div>
+    <div class="svgkutu"><svg id="yt-serit" viewBox="0 0 760 330" role="img" aria-label="Yöntemlere göre örneklem sonuçları"></svg></div>
+    <p class="sonuc" id="yt-yorum">Her örneklem, kendi yönteminin satırında bir nokta olur. Teal çizgi gerçek oy (%48). Noktalar biriktikçe hangi yöntemin doğru yerin etrafında toplandığı, hangisinin kaydığı görünür.</p>
+  </div>
+
+  <div class="dark">
+    <div class="lab">AKILDA KALSIN</div>
+    <div class="big">Kura yöntemleri ortalamada doğruyu bulur; aralarındaki fark, ne kadar şaştıklarıdır.</div>
+    <p>Basit rastgele, sistematik, tabakalı ve küme örneklemede noktalar %48'in etrafında toplanır. Tabakalı daha topludur; sistematik de topludur, çünkü liste mahallelere göre sıralı olduğu için her mahalleden payı kadar kişi kendiliğinden gelir (sistematikte yalnızca 10 farklı başlangıç olduğu için noktalar birkaç sütunda toplanır). Küme ise çok daha dağınıktır. Kolayda ve kota ise hep aynı yöne kayar: bu kayma <b>yanlılıktır</b> ve tekrarla düzelmez.</p>
+  </div>
+
+  <h3>Özet: bütün yöntemler bir arada</h3>
   <p class="lead">Yöntemler iki aileye ayrılır. <b>Olasılıklı</b> yöntemlerde evrendeki herkesin seçilme şansı bilinir ve sıfırdan büyüktür; seçimi kura yapar. Bu yüzden sonuç evrene genellenebilir ve şansın payı hesaplanabilir (Bölüm 10). <b>Olasılıksız</b> yöntemlerde kimin seçileceğine kolaylık ya da araştırmacı karar verir; seçilme şansı bilinmez, genelleme sınırlıdır.</p>
   <div class="tw">
     <table>
@@ -519,15 +602,15 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
   <h3>Hangi yöntem?</h3>
   <p class="lead">Her durumda kullanılan örnekleme yöntemini seç.</p>
   <div class="btns" style="justify-content:space-between">
-    <span class="rozet" id="b3y-skor">Doğru: 0 / 7</span>
+    <span class="rozet" id="b3y-skor">Doğru: 0 / 9</span>
     <button class="btn" id="b3y-reset">↺ Baştan başla</button>
   </div>
   <div id="b3-yontem" style="display:flex;flex-direction:column;gap:12px"></div>
 </section>
 
 <!-- ═══════════════ 04 ═══════════════ -->
-<section class="page" data-p="3">
-  <div class="sh"><span class="no">04</span><h2>Kaç kişi yeter? Örneklem büyüklüğü</h2></div>
+<section class="page" data-p="4">
+  <div class="sh"><span class="no">05</span><h2>Kaç kişi yeter? Örneklem büyüklüğü</h2></div>
 
   <div class="dark quiz" data-c="1">
     <div class="lab">ÖNCE TAHMİN ET</div>
@@ -606,7 +689,7 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
         <li><b>Meydanda durmak:</b> Kolayda örneklemdir. Meydana o saatte gelenler (çalışmayanlar, gençler, merkezde oturanlar) seçilir; evde kalanların şansı yoktur.</li>
         <li><b>Tek bir mahalle:</b> O mahallenin gelir düzeyi, yaşı, siyasi eğilimi bütün ili temsil etmez. Sonuç tek yöne kayar.</li>
         <li><b>Her semtten eşit 100 kişi:</b> Küçük semtler fazla, kalabalık semtler az temsil edilir. Ya her semtten <b>nüfusu oranında</b> kişi seçilir ya da sonuçlar sonradan nüfusa göre ağırlıklandırılır.</li>
-        <li><b>Doğrusu:</b> Semtler tabaka yapılır, her semtten nüfusu oranında kişi seçmen listesinden kura ile çekilir (tabakalı örnekleme, Sayfa 03).</li>
+        <li><b>Doğrusu:</b> Semtler tabaka yapılır, her semtten nüfusu oranında kişi seçmen listesinden kura ile çekilir (tabakalı örnekleme, Sayfa 04).</li>
       </ul>
       <p>Meydanda 1.000 yerine 10.000 kişiye sormak bu kaymayı <b>düzeltmez</b>; yalnızca yanlış sonucu daha "kesin" gösterir. "4 kat örneklem, yarı oynama" kuralı ancak çorba iyi karıştırıldıktan, yani kura ile seçildikten sonra geçerlidir. Bunun en ünlü örneği bir sonraki sayfada.</p>
     </div>
@@ -631,8 +714,8 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 </section>
 
 <!-- ═══════════════ 05 ═══════════════ -->
-<section class="page" data-p="4">
-  <div class="sh"><span class="no">05</span><h2>Büyük ama yanlı: 1936'nın 2 milyonluk anketi</h2></div>
+<section class="page" data-p="5">
+  <div class="sh"><span class="no">06</span><h2>Büyük ama yanlı: 1936'nın 2 milyonluk anketi</h2></div>
 
   <div class="dark quiz" data-c="1">
     <div class="lab">GERÇEK BİR YANILTICI İSTATİSTİK · ABD, 1936</div>
@@ -691,8 +774,8 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 </section>
 
 <!-- ═══════════════ 06 ═══════════════ -->
-<section class="page" data-p="5">
-  <div class="sh"><span class="no">06</span><h2>Yanlılık avcısı</h2></div>
+<section class="page" data-p="6">
+  <div class="sh"><span class="no">07</span><h2>Yanlılık avcısı</h2></div>
   <p class="lead">Her vakada sonucu bozan <b>asıl</b> sorunu seç. Bazı vakalarda birden çok sorun olabilir; geri bildirim hangisinin baskın olduğunu açıklayacak.</p>
   <div class="grid" style="--min:280px;gap:10px">
     <div class="ozet-kutu" style="background:var(--tealbg)"><b style="font-size:18px">Kapsam hatası</b><span class="ne">Bir grup listede hiç yok; seçilme şansı sıfır.</span></div>
@@ -721,8 +804,8 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 </section>
 
 <!-- ═══════════════ 07 ═══════════════ -->
-<section class="page" data-p="6">
-  <div class="sh"><span class="no">07</span><h2>Raporda örneklemi yazmak</h2></div>
+<section class="page" data-p="7">
+  <div class="sh"><span class="no">08</span><h2>Raporda örneklemi yazmak</h2></div>
   <p class="lead">Kusursuz örneklem neredeyse hiç yoktur. Dürüst rapor, örneklemin <b>kim olduğunu</b> ve <b>kime genellenemeyeceğini</b> açıkça yazar. Önce üç cümleyi karşılaştır.</p>
   <div class="card quiz" data-c="2">
     <div class="tag">Dummy (kurgusal) veriler — 100 hasta</div>
@@ -760,9 +843,9 @@ input[type=url]{font:inherit;font-size:17px;padding:12px 14px;border-radius:12px
 </section>
 
 <!-- ═══════════════ 08 ═══════════════ -->
-<section class="page" data-p="7">
+<section class="page" data-p="8">
   <div class="sh">
-    <span class="no">08</span><h2>Özet ve karekod</h2>
+    <span class="no">09</span><h2>Özet ve karekod</h2>
     <button class="btn dolu" data-noprint onclick="window.print()" style="margin-left:auto">Yazdır</button>
   </div>
   <div class="grid" style="--min:300px">
@@ -954,7 +1037,7 @@ function dersBaslat(PAGES, anahtar) {
 (function () {
 const VERI = [[1001,"Göğüs Hastalıkları",61,1,"2026-09-30"],[1002,"Dahiliye",43,0,"2026-10-04"],[1003,"Dahiliye",72,0,"2026-09-03"],[1004,"Acil Servis",69,0,"2026-11-19"],[1005,"Acil Servis",62,0,"2026-11-27"],[1006,"Kardiyoloji",77,1,"2026-11-10"],[1007,"Acil Servis",43,0,"2026-11-14"],[1008,"Kardiyoloji",68,0,"2026-09-14"],[1009,"Acil Servis",55,0,"2026-10-02"],[1010,"Göğüs Hastalıkları",18,1,"2026-10-29"],[1011,"Dahiliye",60,0,"2026-09-07"],[1012,"Nöroloji",27,0,"2026-09-03"],[1013,"Göğüs Hastalıkları",60,1,"2026-10-29"],[1014,"Göğüs Hastalıkları",35,0,"2026-10-28"],[1015,"Acil Servis",44,0,"2026-11-05"],[1016,"Kardiyoloji",53,0,"2026-09-29"],[1017,"Ortopedi",28,0,"2026-09-21"],[1018,"Acil Servis",43,1,"2026-09-29"],[1019,"Dahiliye",50,1,"2026-11-18"],[1020,"Kardiyoloji",57,0,"2026-09-12"],[1021,"Kardiyoloji",83,1,"2026-09-02"],[1022,"Nöroloji",22,0,"2026-11-18"],[1023,"Acil Servis",25,1,"2026-09-10"],[1024,"Ortopedi",52,0,"2026-09-08"],[1025,"Göğüs Hastalıkları",26,1,"2026-09-06"],[1026,"Acil Servis",75,1,"2026-10-17"],[1027,"Dahiliye",41,0,"2026-10-13"],[1028,"Kardiyoloji",64,0,"2026-10-15"],[1029,"Ortopedi",18,0,"2026-09-26"],[1030,"Kardiyoloji",77,0,"2026-11-22"],[1031,"Kardiyoloji",53,0,"2026-11-20"],[1032,"Kardiyoloji",33,1,"2026-10-24"],[1033,"Kardiyoloji",57,0,"2026-11-17"],[1034,"Kardiyoloji",56,0,"2026-10-06"],[1035,"Göğüs Hastalıkları",88,0,"2026-11-27"],[1036,"Kardiyoloji",53,1,"2026-11-21"],[1037,"Genel Cerrahi",28,1,"2026-09-24"],[1038,"Nöroloji",22,0,"2026-11-01"],[1039,"Genel Cerrahi",67,1,"2026-09-10"],[1040,"Acil Servis",20,0,"2026-09-28"],[1041,"Genel Cerrahi",65,0,"2026-11-17"],[1042,"Ortopedi",39,0,"2026-09-30"],[1043,"Ortopedi",31,0,"2026-11-25"],[1044,"Acil Servis",67,0,"2026-10-15"],[1045,"Acil Servis",88,1,"2026-10-05"],[1046,"Ortopedi",70,1,"2026-09-19"],[1047,"Ortopedi",43,0,"2026-10-06"],[1048,"Kardiyoloji",63,1,"2026-11-16"],[1049,"Dahiliye",45,0,"2026-09-15"],[1050,"Göğüs Hastalıkları",71,1,"2026-10-02"],[1051,"Acil Servis",38,0,"2026-11-01"],[1052,"Kardiyoloji",56,1,"2026-09-08"],[1053,"Kardiyoloji",67,0,"2026-09-26"],[1054,"Göğüs Hastalıkları",29,0,"2026-09-17"],[1055,"Dahiliye",52,1,"2026-09-05"],[1056,"Kardiyoloji",80,0,"2026-10-30"],[1057,"Göğüs Hastalıkları",60,1,"2026-11-10"],[1058,"Acil Servis",70,0,"2026-10-28"],[1059,"Göğüs Hastalıkları",64,1,"2026-11-04"],[1060,"Kardiyoloji",66,0,"2026-10-26"],[1061,"Acil Servis",61,1,"2026-10-20"],[1062,"Dahiliye",44,0,"2026-10-12"],[1063,"Dahiliye",36,0,"2026-09-23"],[1064,"Acil Servis",76,1,"2026-11-28"],[1065,"Göğüs Hastalıkları",68,1,"2026-11-12"],[1066,"Dahiliye",59,0,"2026-09-07"],[1067,"Göğüs Hastalıkları",55,1,"2026-11-14"],[1068,"Göğüs Hastalıkları",75,0,"2026-10-02"],[1069,"Kardiyoloji",51,0,"2026-11-24"],[1070,"Kardiyoloji",90,0,"2026-09-12"],[1071,"Kardiyoloji",84,1,"2026-09-02"],[1072,"Kardiyoloji",65,0,"2026-09-30"],[1073,"Ortopedi",40,0,"2026-10-03"],[1074,"Acil Servis",71,0,"2026-11-08"],[1075,"Göğüs Hastalıkları",91,1,"2026-10-07"],[1076,"Ortopedi",53,0,"2026-11-20"],[1077,"Genel Cerrahi",38,0,"2026-11-20"],[1078,"Ortopedi",22,0,"2026-09-08"],[1079,"Nöroloji",21,1,"2026-10-30"],[1080,"Acil Servis",49,0,"2026-11-23"],[1081,"Kardiyoloji",68,0,"2026-09-28"],[1082,"Acil Servis",46,0,"2026-11-26"],[1083,"Ortopedi",79,1,"2026-09-28"],[1084,"Acil Servis",69,1,"2026-10-25"],[1085,"Acil Servis",65,0,"2026-09-17"],[1086,"Dahiliye",59,0,"2026-11-25"],[1087,"Kardiyoloji",72,1,"2026-09-22"],[1088,"Acil Servis",55,0,"2026-09-30"],[1089,"Kardiyoloji",59,0,"2026-10-18"],[1090,"Göğüs Hastalıkları",78,0,"2026-10-22"],[1091,"Acil Servis",41,0,"2026-09-03"],[1092,"Kardiyoloji",52,1,"2026-11-20"],[1093,"Nöroloji",18,0,"2026-09-15"],[1094,"Kardiyoloji",87,0,"2026-11-30"],[1095,"Acil Servis",18,0,"2026-09-11"],[1096,"Acil Servis",77,0,"2026-11-12"],[1097,"Göğüs Hastalıkları",58,0,"2026-09-14"],[1098,"Dahiliye",60,0,"2026-10-04"],[1099,"Göğüs Hastalıkları",18,1,"2026-09-06"],[1100,"Acil Servis",39,0,"2026-10-23"]]; // [Hasta_ID, Basvuru_Birimi, Yas, Sigara (1 = Evet), Basvuru_Tarihi]
 /* ───────── sayfalar ───────── */
-const PAGES = [['01', 'Neden örneklem?'], ['02', 'Evren, liste, örneklem'], ['03', 'Kolayda mı, kura mı?'], ['04', 'Kaç kişi yeter?'], ['05', 'Büyük ama yanlı'], ['06', 'Yanlılık avcısı'], ['07', 'Raporda örneklem'], ['08', 'Özet ve karekod']];
+const PAGES = [['01', 'Neden örneklem?'], ['02', 'Evren, liste, örneklem'], ['03', 'Kolayda mı, kura mı?'], ['04', 'Örnekleme yöntemleri'], ['05', 'Kaç kişi yeter?'], ['06', 'Büyük ama yanlı'], ['07', 'Yanlılık avcısı'], ['08', 'Raporda örneklem'], ['09', 'Özet ve karekod']];
 /* ───────── 01 · çorba ───────── */
 (function corba() {
   const g = $('#tuzlar'), N = 160, K = { cx: 210, cy: 140, rx: 46, ry: 24 };
@@ -1085,6 +1168,131 @@ const bIndex = b => BIRIM.findIndex(x => x[0] === b);
   ciz();
 })();
 
+/* ───────── 04 · Örnekköy yöntem laboratuvarı ───────── */
+(function yt() {
+  let tohum = 20261207; const rnd = () => (tohum = (tohum * 1103515245 + 12345) % 2147483648) / 2147483648;
+  const MAH = [
+    { ad: 'Merkez', a: [2, 11, 4, 9, 6, 12, 5, 7] },
+    { ad: 'Sanayi', a: [18, 14, 17, 15, 16] },
+    { ad: 'Bağlar', a: [14, 8, 12, 10] },
+    { ad: 'Köyler', a: [2, 6, 4] }
+  ];
+  const S = []; let kumeNo = 0;
+  MAH.forEach((m, mi) => m.a.forEach(adet => {
+    const oy = Array.from({ length: 20 }, (_, i) => i < adet);
+    for (let i = 19; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [oy[i], oy[j]] = [oy[j], oy[i]]; }
+    oy.forEach(A => S.push({ id: S.length, mah: mi, kume: kumeNo, A, kadin: rnd() < .5 }));
+    kumeNo++;
+  }));
+  const N = 40, GERCEK = 48, MEYDAN = S.filter(x => x.mah === 0 && x.kume < 3);
+  const ornek = (dizi, k) => karistir(dizi).slice(0, k);
+  const Y = [
+    { ad: 'Basit rastgele', aile: 'ol', sec: () => ornek(S, N),
+      nasil: 'Seçmen listesindeki 400 kişiye 1–400 numara verilir; kura 40 numara çeker.',
+      hastane: 'Yıl içinde başvuran 2.400 hastanın listesinden Excel\'in RASTGELE işleviyle 100 dosya seçmek.',
+      dikkat: 'Tam bir liste gerekir. Küçük gruplar (Köyler) şans eseri az ya da hiç çıkmayabilir.' },
+    { ad: 'Sistematik', aile: 'ol', sec: () => { const b = Math.floor(Math.random() * 10); return S.filter(x => x.id % 10 === b); },
+      nasil: '400 kişi, 40 kişi lazım: k = 400 / 40 = 10. Kura 1–10 arasından başlangıcı seçer (ör. 7); sonra 7, 17, 27, … 397. kişiler.',
+      hastane: 'Taburcu listesinden her 24. dosya (başlangıç kura ile).',
+      dikkat: 'Uygulaması kolaydır. Liste burada mahallelere göre sıralı olduğu için her mahalleden payı kadar kişi kendiliğinden gelir. Listede düzenli bir tekrar varsa (ör. her 10. kayıt hep köşe başındaki ev) yanlılık olur.' },
+    { ad: 'Tabakalı', aile: 'ol', sec: () => [16, 10, 8, 6].flatMap((k, mi) => ornek(S.filter(x => x.mah === mi), k)),
+      nasil: 'Seçmenler önce mahallelere (tabakalara) ayrılır. Her mahalleden nüfus payı kadar kişi kura ile seçilir: Merkez 16, Sanayi 10, Bağlar 8, Köyler 6.',
+      hastane: 'Acil Servis hastaların %25\'i ise 100 kişilik örneklemin 25\'i Acil\'den kura ile seçilir; diğer birimler de payı kadar.',
+      dikkat: 'Her grubun temsil edilmesini garanti eder. Gruplar birbirinden farklıysa (burada Sanayi A\'yı, Köyler B\'yi destekliyor) sonuçlar daha az dağılır. Tabakaların büyüklüğünü bilmek gerekir.' },
+    { ad: 'Küme', aile: 'ol', sec: () => { const k = ornek([...Array(20).keys()], 2); return S.filter(x => k.includes(x.kume)); },
+      nasil: 'İlçe 20 sokağa (kümeye) bölünür. Kura 2 sokak seçer; seçilen sokaklardaki 20\'şer seçmenin hepsine sorulur.',
+      hastane: 'İldeki 25 aile sağlığı merkezinden 5\'ini kura ile seçip o merkezlerin bütün ebelerine anket yapmak.',
+      dikkat: 'Ucuzdur: anketçi yalnızca 2 sokağa gider. Ama aynı sokaktakiler birbirine benzer; hangi sokağın çıktığına göre sonuç çok oynar. Aynı kesinlik için daha çok kişi gerekir.' },
+    { ad: 'Kolayda (meydan)', aile: 'olz', sec: () => ornek(MEYDAN, N),
+      nasil: 'Anketçi meydanda durur, önünden geçen 40 kişiye sorar. Meydana yakın Merkez sokaklarının seçmenleri seçilir.',
+      hastane: 'Göğüs polikliniği önündeki ilk 10 hasta (Sayfa 03).',
+      dikkat: 'Köylerin, Sanayi\'nin, Bağlar\'ın seçilme şansı sıfır. Kaç kez tekrar edersen et sonuç aynı yöne kayar.' },
+    { ad: 'Kota', aile: 'olz', sec: () => { const k = karistir(MEYDAN); return [...k.filter(x => x.kadin).slice(0, 20), ...k.filter(x => !x.kadin).slice(0, 20)]; },
+      nasil: 'Anketçiye "20 kadın, 20 erkek" kotası verilir. Anketçi kotayı yine meydanda, önünden geçenlerle doldurur.',
+      hastane: '"50 kadın, 50 erkek" kotası; ama kişileri yine anketçi seçer.',
+      dikkat: 'Cinsiyet dağılımı tutar ama mahalle dağılımı tutmaz. Kota, kolayda örneklemi düzenli gösterir; yanlılığı gidermez.' }
+  ];
+  const SON = Y.map(() => []);
+  let su = -1, secili = new Set(), kumeler = new Set();
+
+  const ilce = $('#yt-ilce');
+  ilce.innerHTML = MAH.map((m, mi) => {
+    const nufus = m.a.length * 20, kum = S.filter(x => x.mah === mi).map(x => x.kume).filter((v, i, d) => d.indexOf(v) === i);
+    return `<div class="mah"><div class="mah-ad">${m.ad}<span>${nufus} kişi</span></div>${mi === 0 ? '<div class="meydan">⛲ Meydan (ilk üç sokak)</div>' : ''}` +
+      kum.map(k => `<div class="sokak" data-k="${k}">${S.filter(x => x.kume === k).map(x => `<i class="secmen" data-id="${x.id}"></i>`).join('')}</div>`).join('') + '</div>';
+  }).join('');
+  const NOKTA = $$('.secmen', ilce), SOKAK = $$('.sokak', ilce);
+
+  $('#yt-dugmeler').innerHTML = Y.map((y, i) => `<button data-i="${i}" class="${y.aile}">${y.ad}</button>`).join('');
+  $$('#yt-dugmeler button').forEach(b => b.onclick = () => { su = +b.dataset.i; cek(); });
+
+  function boya() {
+    const gercek = $('#yt-gercek').checked;
+    ilce.classList.toggle('gercek', gercek);
+    NOKTA.forEach(d => { const x = S[+d.dataset.id], sec = secili.has(x.id), goster = sec || gercek;
+      d.className = 'secmen' + (goster ? (x.A ? ' a' : ' b') : '') + (sec ? ' sec' : ''); });
+    SOKAK.forEach(k => k.classList.toggle('kume', kumeler.has(+k.dataset.k)));
+  }
+  function kart() {
+    $$('#yt-dugmeler button').forEach((b, i) => b.classList.toggle('su', i === su));
+    if (su < 0) return;
+    const y = Y[su];
+    $('#yt-kart').style.background = y.aile === 'ol' ? 'var(--tealbg)' : 'var(--pinkbg)';
+    $('#yt-kart').innerHTML = `<b class="bas">${y.ad}</b><span class="not" style="margin:0">${y.aile === 'ol' ? 'Olasılıklı yöntem: seçimi kura yapar' : 'Olasılıksız yöntem: seçimi kolaylık yapar'}</span>` +
+      `<div class="sat"><span>Seçim anketinde</span><span>${y.nasil}</span></div><div class="sat"><span>Hastanede</span><span>${y.hastane}</span></div><div class="sat"><span>Dikkat</span><span>${y.dikkat}</span></div>`;
+  }
+  function cek(kac) {
+    if (su < 0) return;
+    for (let t = 0; t < (kac || 1); t++) {
+      const o = Y[su].sec(); secili = new Set(o.map(x => x.id));
+      kumeler = su === 3 ? new Set(o.map(x => x.kume)) : new Set();
+      SON[su].push(o.filter(x => x.A).length / o.length * 100);
+    }
+    const o = [...secili].map(i => S[i]), k = o.filter(x => x.A).length;
+    $('#yt-sonuc').textContent = '%' + fmt(k / o.length * 100);
+    $('#yt-sonuc-ne').innerHTML = `Bu örneklemde A partisi (${o.length} kişiden ${k})`;
+    const mah = MAH.map((m, mi) => `${m.ad} ${o.filter(x => x.mah === mi).length}`).join(' · ');
+    const kad = o.filter(x => x.kadin).length;
+    $('#yt-mah').innerHTML = `<b>Örneklemin mahallelere dağılımı:</b> ${mah}. <span style="color:var(--ink2)">(Payına düşen: Merkez 16 · Sanayi 10 · Bağlar 8 · Köyler 6)</span>${su === 5 ? ` · Kadın ${kad}, erkek ${o.length - kad}` : ''}`;
+    kart(); boya(); ciz();
+  }
+  function ciz() {
+    const svg = $('#yt-serit'), W = genislik(svg), dar = W < 600, sol = dar ? 14 : 170, sag = dar ? 14 : 150, SH = dar ? 62 : 48, ust = 14;
+    const H = ust + Y.length * SH + 34; svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.innerHTML = '';
+    const X = v => sol + v / 100 * (W - sol - sag);
+    for (let v = 0; v <= 100; v += (dar ? 25 : 10)) { el('line', { x1: X(v), x2: X(v), y1: ust, y2: H - 30, stroke: '#EDE6D8', 'stroke-width': 1 }, svg); yazi(svg, X(v), H - 12, '%' + v, { s: 13, c: '#6B6457' }); }
+    el('line', { x1: X(GERCEK), x2: X(GERCEK), y1: ust - 6, y2: H - 30, stroke: '#0E6E65', 'stroke-width': 2.5 }, svg);
+    Y.forEach((y, i) => {
+      const taban = ust + (i + 1) * SH - 8, d = SON[i], say = {};
+      el('line', { x1: X(0), x2: X(100), y1: taban + 2, y2: taban + 2, stroke: '#C9C2B3', 'stroke-width': 1 }, svg);
+      const ad = y.ad + (dar && d.length > 1 ? ` · ort. %${fmt(ort(d))}, SS ${fmt(ss(d))}` : '');
+      if (dar) yazi(svg, sol, taban - SH + 22, ad, { s: 13, c: i === su ? '#1E2740' : '#3A4258', w: 700, a: 'start' });
+      else yazi(svg, sol - 10, taban - 6, y.ad, { s: 14, c: i === su ? '#1E2740' : '#3A4258', w: 700, a: 'end' });
+      d.forEach(v => { const b = Math.round(v / 2.5) * 2.5; say[b] = (say[b] || 0) + 1; });
+      const ar = Math.min(4.5, (SH - (dar ? 26 : 14)) / Math.max(1, ...Object.values(say)));
+      Object.keys(say).forEach(v => { for (let j = 0; j < say[v]; j++) el('circle', { cx: X(+v), cy: taban - 2 - j * ar, r: Math.max(1.3, Math.min(3, ar / 2)), fill: y.aile === 'ol' ? '#6B4FA0' : '#E0603A' }, svg); });
+      if (!dar && d.length > 1) yazi(svg, W - sag + 10, taban - 6, `ort. %${fmt(ort(d))} · SS ${fmt(ss(d))}`, { s: 13, c: '#3A4258', a: 'start' });
+    });
+    yorumla();
+  }
+  function yorumla() {
+    const dolu = Y.map((y, i) => ({ y, d: SON[i] })).filter(o => o.d.length >= 20);
+    if (dolu.length < 2) return;
+    const ol = dolu.filter(o => o.y.aile === 'ol'), olz = dolu.filter(o => o.y.aile === 'olz');
+    let t = 'Mor noktalar (kura yöntemleri): ' + (ol.length ? ol.map(o => `${o.y.ad} ort. <b>%${fmt(ort(o.d))}</b>`).join(', ') : '—') + '. ';
+    if (olz.length) t += 'Turuncu noktalar (kolayda yöntemler): ' + olz.map(o => `${o.y.ad} ort. <b style="color:var(--orange-d)">%${fmt(ort(o.d))}</b>`).join(', ') + '. ';
+    t += 'Gerçek oy %48. Kura yöntemlerinin ortalaması gerçeğe oturuyor, farkları dağınıklıkta (SS). Kolayda ve kota, tekrar ettikçe aynı yanlış yerde birikiyor: meydanın çevresi B\'yi daha çok destekliyor.';
+    $('#yt-yorum').innerHTML = t;
+  }
+  $('#yt-bir').onclick = () => { if (su < 0) su = 0; cek(); };
+  $('#yt-elli').onclick = () => { if (su < 0) su = 0; cek(50); };
+  $('#yt-hepsi').onclick = () => { const s0 = su < 0 ? 0 : su; for (let i = 0; i < Y.length; i++) { su = i; cek(50); } su = s0; cek(); };
+  $('#yt-gercek').onchange = boya;
+  $('#yt-reset').onclick = () => { SON.forEach(d => d.length = 0); su = -1; secili = new Set(); kumeler = new Set(); $('#yt-kart').style.background = 'var(--sand)'; $('#yt-kart').textContent = 'Yukarıdan bir yöntem seç.'; $('#yt-sonuc').textContent = '—'; $('#yt-sonuc-ne').textContent = 'Bu örneklemde A partisi'; $('#yt-mah').textContent = 'Örneklemin mahallelere dağılımı burada görünecek.'; $('#yt-yorum').innerHTML = 'Her örneklem, kendi yönteminin satırında bir nokta olur. Teal çizgi gerçek oy (%48). Noktalar biriktikçe hangi yöntemin doğru yerin etrafında toplandığı, hangisinin kaydığı görünür.'; kart(); boya(); ciz(); };
+  CIZ.push(ciz);
+  boya(); ciz();
+})();
+
 /* ───────── 03b · yöntem sınıflama ───────── */
 siniflaKart('#b3-yontem', '#b3y-skor', '#b3y-reset', ['Basit rastgele', 'Sistematik', 'Tabakalı', 'Küme', 'Kolayda', 'Kota'], [
   ['Hastane kayıt listesindeki 3.000 hastaya numara verildi; Excel\'in RASTGELE işleviyle 150 numara çekildi.', 0, 'Herkesin seçilme şansı eşit ve seçimi kura yapıyor.'],
@@ -1093,6 +1301,8 @@ siniflaKart('#b3-yontem', '#b3y-skor', '#b3y-reset', ['Basit rastgele', 'Sistema
   ['İldeki 25 aile sağlığı merkezinden 5\'i kura ile seçildi; seçilen merkezlerdeki bütün ebelere anket yapıldı.', 3, 'Kişiler değil merkezler (kümeler) kura ile seçildi; seçilen kümelerde herkese soruldu.'],
   ['Anketçi AVM girişinde durdu; durmayı kabul eden 200 kişiye sordu.', 4, 'Kimin seçileceğini kolaylık belirledi. AVM\'ye gelmeyenlerin şansı yok.'],
   ['Anketçiye "50 kadın, 50 erkek; yarısı 40 yaş altı" dendi; anketçi bu sayıları sokakta karşılaştığı kişilerle doldurdu.', 5, 'Grupların sayısı tutuyor ama kişileri kura değil anketçi seçti. Kota, kolayda örneklemin düzenli bir türüdür.'],
+  ['Anket şirketi Türkiye\'yi bölgelere ayırdı; her bölgeden seçmen sayısı oranında kişiyi seçmen listesinden kura ile seçti.', 2, 'Bölgeler tabaka; her tabakadan payı kadar kişi kura ile seçildi. Ciddi seçim anketlerinin temel yöntemi.'],
+  ['Anketçi ilçedeki 120 sandık bölgesinden 6\'sını kura ile seçti ve o sandık bölgelerindeki bütün seçmenlere sordu.', 3, 'Sandık bölgeleri küme; kişiler değil bölgeler kura ile seçildi.'],
   ['Sosyal medyada paylaşılan sağlık anketine 1.200 kişi katıldı.', 4, 'Büyük sayı yanıltmasın: anketi gören ve doldurmak isteyenler katıldı. Gönüllü yanıt da içeren bir kolayda örneklem.']
 ]);
 
